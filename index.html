@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Premium Age Calculator</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Background Glow -->
+  <div class="bg-glow glow1"></div>
+  <div class="bg-glow glow2"></div>
+
+  <div class="container">
+
+    <div class="card">
+
+      <div class="top">
+        <h1>Age Calculator</h1>
+        <p>Discover your exact age in years, months, days & more ✨</p>
+      </div>
+
+      <div class="input-box">
+        <label>Date of Birth</label>
+        <input type="date" id="dob">
+      </div>
+
+      <button id="calculateBtn">
+        Calculate Age
+      </button>
+
+      <div class="results">
+
+        <div class="result-card">
+          <h2 id="years">0</h2>
+          <span>Years</span>
+        </div>
+
+        <div class="result-card">
+          <h2 id="months">0</h2>
+          <span>Months</span>
+        </div>
+
+        <div class="result-card">
+          <h2 id="days">0</h2>
+          <span>Days</span>
+        </div>
+
+      </div>
+
+      <div class="extra-info">
+
+        <div class="info-box">
+          <h3>Next Birthday 🎂</h3>
+          <p id="birthdayText">--</p>
+        </div>
+
+        <div class="info-box">
+          <h3>Total Life Stats ⏳</h3>
+          <p id="lifeStats">--</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
